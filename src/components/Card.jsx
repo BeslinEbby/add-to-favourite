@@ -24,7 +24,7 @@ const Card = ({cardItem, favImgs, setFavImgs}) => {
    }, [favImgs, cardItem.id]);
 
    return (
-      <div className={`card `}>
+      <div className={`card ${classState}`}>
          <img src={heart} className="heart" />
          <img src={cardItem.imgSrc} className="card-img" />
          <button onClick={()=>addToFavorites(cardItem.id)}>{btnTextState}</button>
