@@ -6,7 +6,7 @@ const Card = ({cardItem}) => {
    const [classState, setClassState] = useState("");
 
    return (
-      <div className={`card`}>
+      <div className={`card `}>
          <img src={heart} className="heart" />
          <img src={cardItem.imgSrc} className="card-img" />
          <button>{btnTextState}</button>
