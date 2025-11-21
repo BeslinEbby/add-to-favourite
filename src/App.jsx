@@ -1,9 +1,15 @@
 import React, { useState } from "react";
 import Card from "./components/Card";
 import cardData from "./cardData";
+import Favourites from "./components/Favourites";
 
 const App = () => {
    const [favImgs, setFavImgs] = useState([]);
+
+   const removeFavImg=(imgId) =>{
+      setFavImgs(favImgs.filter((id) => id !== imgId));
+   }
+
    return (
       <>
          <div className="add-to-fav">
@@ -14,7 +20,7 @@ const App = () => {
                ))}
             </div>
          </div>
-         {favImgs.length > 0 && <Favorites favImgs={favImgs}  />}
+         {favImgs.length > 0 && <Favourites favImgs={favImgs} removeFavImg={removeFavImg} />}
       </>
    );
 };

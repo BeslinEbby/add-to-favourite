@@ -1,12 +1,19 @@
 import React from "react";
 import cardData from "../cardData";
 
-const Favourites = ({ favImgs }) => {
+const Favourites = ({ favImgs, removeFavImg }) => {
    const userFavImages = cardData.map((data) => {
       if (favImgs.includes(data.id)) {
          return (
             <div className="fav-img-div">
-               <button className="closeBtn">X</button>
+               <button
+                  className="closeBtn"
+                  onClick={() => {
+                     removeFavImg(data.id);
+                  }}
+               >
+                  X
+               </button>
                <img src={data.imgSrc} className="fav-img" />
             </div>
          );
