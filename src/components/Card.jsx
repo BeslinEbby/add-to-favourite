@@ -5,7 +5,7 @@ const Card = ({cardItem, favImgs, setFavImgs}) => {
    const [btnTextState, setBtnTextState] = useState("add to favourites");
    const [classState, setClassState] = useState("");
 
-   function addToFavorites(imgId) {
+   function addToFavourites(imgId) {
       if (favImgs.includes(imgId)) {
          setFavImgs(favImgs.filter((item) => item !== imgId));
       } else {
@@ -15,10 +15,10 @@ const Card = ({cardItem, favImgs, setFavImgs}) => {
 
    useEffect(() => {
       if (favImgs.includes(cardItem.id)) {
-         setBtnTextState("remove from favorites");
+         setBtnTextState("remove from favourites");
          setClassState("active");
       } else {
-         setBtnTextState("add to favorites");
+         setBtnTextState("add to favourites");
          setClassState("");
       }
    }, [favImgs, cardItem.id]);
@@ -27,7 +27,7 @@ const Card = ({cardItem, favImgs, setFavImgs}) => {
       <div className={`card ${classState}`}>
          <img src={heart} className="heart" />
          <img src={cardItem.imgSrc} className="card-img" />
-         <button onClick={()=>addToFavorites(cardItem.id)}>{btnTextState}</button>
+         <button onClick={()=>addToFavourites(cardItem.id)}>{btnTextState}</button>
       </div>
    );
 };
