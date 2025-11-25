@@ -11,9 +11,9 @@ const App = () => {
    }
 
    return (
-      <>
+      <div className="container">
          <div className="add-to-fav">
-            <h2>Add to Favorite</h2>
+            <h2>Add to Favourite</h2>
             <div className="cards">
                {cardData.map((cardItem) => (
                   <Card key={cardItem.id} cardItem={cardItem} favImgs={favImgs} setFavImgs={setFavImgs}  />
@@ -21,7 +21,7 @@ const App = () => {
             </div>
          </div>
          {favImgs.length > 0 && <Favourites favImgs={favImgs} removeFavImg={removeFavImg} />}
-      </>
+      </div>
    );
 };
 

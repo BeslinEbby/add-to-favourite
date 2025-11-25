@@ -3,12 +3,14 @@
   padding: 0;
   box-sizing: border-box;
 }
-.add-to-fav{
-  padding: 20px;
+.container{
+  display: flex;
+  padding: 20px 40px;
 }
+
 .add-to-fav h2{
   text-align: center;
-  margin: 20px 0;
+  margin-bottom: 20px;
 }
 
 .cards{
@@ -18,7 +20,6 @@
   justify-content: center;
   width: fit-content;
   margin: auto;
-  padding: 0 40px;
 }
 
 .card{
@@ -76,10 +77,10 @@ opacity: 100;
 .card.active button{
   background-color: rgba(205, 24, 24, 0.9);
 }
+
 .favourites{
   width: 100%;
   height: fit-content;
-  padding: 0 40px;
   animation: show 0.7s ease-in-out;
 }
 
