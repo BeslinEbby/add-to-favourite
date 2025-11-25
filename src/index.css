@@ -118,6 +118,7 @@ opacity: 100;
   top: 0;
   right: 0;
   cursor: pointer;
+  border: none;
 }
 
 @keyframes show{
